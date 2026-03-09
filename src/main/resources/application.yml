@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: llm-service
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+server:
+  port: 8080
+
+ai-engine:
+  base-url: ${AI_ENGINE_URL:http://localhost:8000}
+
+conversation:
+  max-history: 10
+  ttl-hours: 2
+  summary-threshold: 10
