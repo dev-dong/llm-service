@@ -86,9 +86,9 @@ public class ConversationService {
                 .get(summaryKey(sessionId));
     }
 
-    public Mono<Void> saveSummary(String sessionId, String code) {
+    public Mono<Void> saveSummary(String sessionId, String summary) {
         return snapshotRedisTemplate.opsForValue()
-                .set(summaryKey(sessionId), code, Duration.ofHours(ttlHours))
+                .set(summaryKey(sessionId), summary, Duration.ofHours(ttlHours))
                 .then();
     }
 }

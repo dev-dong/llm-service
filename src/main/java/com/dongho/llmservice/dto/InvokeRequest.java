@@ -10,6 +10,8 @@ import java.util.List;
 @Builder
 public class InvokeRequest {
     private String query;
+    private String sessionId;
     private List<MessageItem> history;
     private String summary;
+    private String codeSnapshot;
 }

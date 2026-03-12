@@ -15,3 +15,13 @@ conversation:
   max-history: 10
   ttl-hours: 2
   summary-threshold: 10
+
+app:
+  file:
+    max-size-mb: 5
+    allowed-extensions:
+      - .java
+      - .py
+      - .js
+      - .ts
+      - .kt
